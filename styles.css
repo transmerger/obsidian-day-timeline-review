@@ -1,0 +1,218 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+/* Day Timeline Review 插件样式 */
+
+/* ---------- 视图骨架 ---------- */
+.day-timeline-review-view {
+  padding: 8px 12px;
+}
+.day-timeline-review-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.day-timeline-review-tab {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  cursor: pointer;
+  font-size: 13px;
+}
+.day-timeline-review-tab:hover {
+  background: var(--interactive-hover);
+}
+.day-timeline-review-tab.is-active {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border-color: transparent;
+}
+.day-timeline-review-refresh {
+  margin-left: auto;
+}
+.day-timeline-review-embed {
+  padding: 4px 0;
+}
+
+/* ---------- 时间轴 ---------- */
+.day-timeline-review-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin: 6px 0 14px;
+  font-size: 12px;
+}
+.day-timeline-review-legend + .day-timeline-review-row {
+  margin-top: 42px;
+}
+.day-timeline-review-range {
+  margin: 0;
+}
+.day-timeline-review-date-token {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.day-timeline-review-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.day-timeline-review-swatch {
+  width: 18px;
+  height: 8px;
+  border-radius: 999px;
+  display: inline-block;
+}
+.day-timeline-review-row {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  margin: 28px 0 38px;
+}
+.day-timeline-review-date {
+  padding-top: 8px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.timeline {
+  position: relative;
+  height: 42px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background: var(--background-secondary);
+  overflow: visible;
+}
+.day-timeline-review-missing {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-normal);
+}
+.timeline-clip {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.timeline-segment {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+}
+.timeline-segment-unclassified {
+  box-sizing: border-box;
+  border-top: 0;
+  border-bottom: 0;
+  background: color-mix(in srgb, var(--text-muted) 12%, transparent);
+}
+.timeline-marker {
+  position: absolute;
+  top: -6px;
+  bottom: -6px;
+  width: 0;
+  border-left: 2px solid var(--text-normal);
+}
+.timeline-marker span {
+  position: absolute;
+  top: -18px;
+  transform: translateX(-50%);
+  font-size: 11px;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--text-normal);
+  font-weight: 600;
+}
+.day-timeline-review-summary {
+  margin-top: 6px;
+  color: var(--text-normal);
+  font-size: 12px;
+}
+.day-timeline-review-note {
+  color: var(--text-normal);
+  margin: -4px 0 8px;
+}
+.day-timeline-review-table {
+  width: 100%;
+  table-layout: fixed;
+  margin: 8px 0 18px;
+}
+.day-timeline-review-table th,
+.day-timeline-review-table td {
+  color: var(--text-normal);
+}
+.day-timeline-review-button {
+  margin: 8px 0 16px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  cursor: pointer;
+}
+.day-timeline-review-date-input {
+  border: 0;
+  border-bottom: 1px solid var(--text-normal);
+  background: transparent;
+  color: var(--text-normal);
+  font: inherit;
+  padding: 0;
+}
+.day-timeline-review-single-day {
+  margin-top: 18px;
+}
+.day-timeline-review-timeline-details {
+  margin-top: 8px;
+}
+.day-timeline-review-timeline-details > summary {
+  cursor: pointer;
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+/* ---------- 事件查询 ---------- */
+.day-timeline-review-search-result-total {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 12px 0 4px;
+}
+.day-timeline-review-search-note {
+  color: var(--text-normal);
+  font-size: 12px;
+  margin: 0 0 8px;
+}
+.day-timeline-review-search-tags {
+  color: var(--text-faint);
+  font-size: 11px;
+}
+.day-timeline-review-search-month {
+  margin: 10px 0 0;
+}
+.day-timeline-review-search-month > summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  margin: 8px 0;
+}
+.day-timeline-review-search-day {
+  font-weight: 600;
+  font-size: 15px;
+  margin-top: 8px;
+}
+.day-timeline-review-search-day a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+/* ---------- 设置页高级字段 ---------- */
+.day-timeline-review-rules-input {
+  width: 100%;
+  font-family: var(--font-monospace);
+  font-size: 12px;
+}

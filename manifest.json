@@ -1,0 +1,10 @@
+{
+  "id": "day-timeline-review",
+  "name": "Day Timeline Review",
+  "version": "1.1.6",
+  "minAppVersion": "1.0.0",
+  "description": "日记时间轴与回顾：读取每日 # 今天 下的时间条目，生成时间轴、平均时长、入睡时间、运动统计与事件总耗时查询。",
+  "author": "transmerger",
+  "authorUrl": "https://github.com/transmerger",
+  "isDesktopOnly": false
+}
